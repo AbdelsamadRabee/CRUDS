@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;500&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-light">
+        <div class="  vh-100 align-content-center container p-5">
+            <h1 class="text-center text-primary">Product Management System</h1>
+            <div class="mb-3">
+                <label for="ProductName " class="form-label">Product Name :</label>
+                <input type="text" class="form-control" id="ProductName">
+            </div>
+            <div class="mb-3">
+                <label for="ProductPrice " class="form-label">Product Price :</label>
+                <input type="text" class="form-control" id="ProductPrice">
+            </div>
+            <div class="mb-3">
+                <label for="ProductCategory " class="form-label">Product Category :</label>
+                <input type="text" class="form-control" id="ProductCategory">
+            </div>
+            <div class="mb-3">
+                <label for="ProductDesc" class="form-label">Product Desc :</label>
+                <textarea class="form-control" id="ProductDesc" rows="2"></textarea>
+            </div>
+            <button onclick="addProduct();" type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </div>
+
+    <div class="search">
+        <div class="container text-center text-primary p-5">
+            <h2>Products</h2>
+            <input onkeyup="searchProduct();" type="text" class="form-control" id="searchInput" placeholder="Search By Name">
+        </div>
+    </div>
+
+
+    <div class="  ">
+        <div class="container p-5">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">ProductName</th>
+                        <th scope="col">ProductPrice</th>
+                        <th scope="col">ProductCategory</th>
+                        <th scope="col">ProductDesc</th>
+                        <th scope="col">D</th>
+                        <th scope="col">U</th>
+
+                    </tr>
+                </thead>
+                <tbody id="productsContainerID">
+                    <tr>
+
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
